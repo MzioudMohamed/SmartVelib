@@ -128,7 +128,7 @@ PFA_Project/
 
 - **Sample predictions**  
 
-![predictions](images/image1.png)
+![predictions](images/Image1.png)
 
 
 
